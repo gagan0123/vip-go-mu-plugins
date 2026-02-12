@@ -42,16 +42,16 @@
     "style-loader": "^3.3.1",
     "terser-webpack-plugin": "^5.2.5",
     "url-loader": "^4.1.1",
-    "webpack": "^5.64.0",
+    "webpack": "^5.105.2",
     "webpack-cli": "^5.0.0",
-    "webpack-dev-server": "^4.4.0"
+    "webpack-dev-server": "^5.2.1"
   },
   "dependencies": {
     "classnames": "^2.3.2",
     "clipboard": "^2.0.11",
     "pluralize": "^8.0.0",
     "preact": "^10.11.0",
-    "prismjs": "^1.29.0",
+    "prismjs": "^1.30.0",
     "react-simple-code-editor": "^0.13.1"
   }
 }
